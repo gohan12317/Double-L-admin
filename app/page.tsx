@@ -26,7 +26,7 @@ export default function Home() {
           Website admin
         </p>
         <h1 className="mt-2 text-3xl font-black tracking-tight md:text-4xl">
-          Edit the public website from one place. G Na
+          Edit the public website from one place. 
         </h1>
         <p className="mt-3 text-sm leading-6 text-stone-400">
           This dashboard is for updating Double L Builders content such as
